@@ -1,0 +1,208 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --primary: #6C5CE7;
+  --primary-dark: #5A4BD1;
+  --bg: #0A0A0F;
+  --bg-card: #14141F;
+  --bg-card-hover: #1A1A2E;
+  --text: #E8E8F0;
+  --text-secondary: #9090A8;
+  --text-muted: #606078;
+  --border: #2A2A3E;
+  --gradient: linear-gradient(135deg, #6C5CE7, #A855F7);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+
+/* Nav */
+nav {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(10, 10, 15, 0.9);
+  backdrop-filter: blur(20px);
+  z-index: 100;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-logo {
+  font-size: 20px;
+  font-weight: 700;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.nav-links { display: flex; gap: 20px; align-items: center; }
+.nav-links a { color: var(--text-secondary); font-size: 14px; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+
+/* Language Selector */
+.lang-select {
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+}
+.lang-select:hover { border-color: var(--primary); }
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 0 80px;
+}
+.hero-icon {
+  width: 88px;
+  height: 88px;
+  background: var(--gradient);
+  border-radius: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin-bottom: 32px;
+  box-shadow: 0 20px 60px rgba(108, 92, 231, 0.3);
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+.hero p {
+  font-size: 20px;
+  color: var(--text-secondary);
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+.hero-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Features */
+.features {
+  padding: 60px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.feature {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  transition: background 0.2s;
+}
+.feature:hover { background: var(--bg-card-hover); }
+.feature-icon { font-size: 28px; margin-bottom: 12px; }
+.feature h3 { font-size: 16px; margin-bottom: 6px; }
+.feature p { font-size: 14px; color: var(--text-secondary); }
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 80px 0;
+}
+.cta h2 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
+.cta p { color: var(--text-secondary); margin-bottom: 32px; }
+.btn-primary {
+  display: inline-block;
+  padding: 14px 36px;
+  background: var(--gradient);
+  color: #fff;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 40px rgba(108, 92, 231, 0.4);
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 40px 0;
+  text-align: center;
+}
+footer .links { margin-bottom: 16px; }
+footer .links a {
+  color: var(--text-secondary);
+  margin: 0 12px;
+  font-size: 14px;
+}
+footer .copyright {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* Legal Pages */
+.legal {
+  padding: 60px 0 100px;
+}
+.legal h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.legal .date {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.legal h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 36px 0 12px;
+  color: var(--text);
+}
+.legal h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 8px;
+  color: var(--text);
+}
+.legal p, .legal li {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.legal ul {
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 32px; }
+  .hero p { font-size: 16px; }
+  .features { grid-template-columns: 1fr; }
+  .cta h2 { font-size: 24px; }
+}
